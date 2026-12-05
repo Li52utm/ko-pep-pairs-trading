@@ -1,8 +1,8 @@
 {
   "sample": {
     "start": "2010-01-04",
-    "end": "2026-12-03",
-    "years": 16.91170431211499,
+    "end": "2026-12-04",
+    "years": 16.914442162902123,
     "n_tickers": 40,
     "n_rival_pairs": 20,
     "n_mined_pairs": 780
@@ -10,48 +10,48 @@
   "hindsight_directions": {
     "best_pair": "INTC/AMD",
     "best_direction": "long A / long B",
-    "best_return": 26.612096131052116,
-    "median_best_return": 6.978119700432492
+    "best_return": 24.418563807110644,
+    "median_best_return": 7.0454763964230605
   },
   "leaderboard": {
     "rivals": {
       "best_pair": "GS/MS",
-      "best_sharpe": 0.49216419303737946,
-      "tenth_best_sharpe": 0.04304117180864998,
-      "median_sharpe": 0.012251309396597411,
+      "best_sharpe": 0.492102634562005,
+      "tenth_best_sharpe": 0.04303823671828384,
+      "median_sharpe": 0.012251525096303865,
       "share_positive": 0.5
     },
     "mined": {
       "best_pair": "VZ/WMT",
-      "best_sharpe": 0.5716035879197661,
-      "tenth_best_sharpe": 0.4620971353565526,
-      "median_sharpe": -0.024505704766190187,
-      "share_positive": 0.45897435897435895
+      "best_sharpe": 0.571539846810181,
+      "tenth_best_sharpe": 0.46028404161693004,
+      "median_sharpe": -0.025853245248247413,
+      "share_positive": 0.4576923076923077
     }
   },
   "ko_pep_rank_in_mined": 549,
   "luck": {
     "n_sims": 20,
-    "seconds_per_sim": 23.400608714649998,
-    "best_sharpe_min": 0.5119279045000977,
-    "best_sharpe_median": 0.6418932241248759,
-    "best_sharpe_max": 0.8655341149354577,
-    "tenth_best_sharpe_median": 0.4131759392378673,
-    "rule_of_thumb_best_sharpe": 0.8874326464651418
+    "seconds_per_sim": 16.934249980550003,
+    "best_sharpe_min": 0.3962303550152859,
+    "best_sharpe_median": 0.6377633146670205,
+    "best_sharpe_max": 0.82291266470224,
+    "tenth_best_sharpe_median": 0.4436749702248799,
+    "rule_of_thumb_best_sharpe": 0.8873608215573744
   },
   "walk_forward": {
     "rivals": {
       "strategy": {
-        "total_return": -0.0707263893146957,
-        "sharpe": -0.20836522782332453
+        "total_return": -0.07185949369541583,
+        "sharpe": -0.21165513673172107
       },
       "pairs_long_only": {
-        "total_return": 1.1934713893844937,
-        "sharpe": 1.0150153989203934
+        "total_return": 1.1962450117136487,
+        "sharpe": 1.0172111972979694
       },
       "equal_weight": {
-        "total_return": 2.4778802227507892,
-        "sharpe": 0.9944946968465085
+        "total_return": 2.477241375851862,
+        "sharpe": 0.9941098694371504
       },
       "n_windows": 32,
       "windows_with_no_pair": 8,
@@ -60,16 +60,16 @@
     },
     "mined": {
       "strategy": {
-        "total_return": -0.015376051434248764,
-        "sharpe": -0.018450844979776355
+        "total_return": -0.014585642098224341,
+        "sharpe": -0.0174999665813231
       },
       "pairs_long_only": {
-        "total_return": 2.17722368101627,
-        "sharpe": 0.7849031791417082
+        "total_return": 2.1792110767036137,
+        "sharpe": 0.7855199318668196
       },
       "equal_weight": {
-        "total_return": 2.4778802227507892,
-        "sharpe": 0.9944946968465085
+        "total_return": 2.477241375851862,
+        "sharpe": 0.9941098694371504
       },
       "n_windows": 32,
       "windows_with_no_pair": 0,
